@@ -1,185 +1,115 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:2B4C7E&height=220&section=header&text=Hasnain%20Ali&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%2F%20ML%20Engineer%20%7C%20Generative%20AI%20%26%20LLM%20Developer&descAlignY=55&descSize=20" width="100%"/>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · hasnain0122e</sub></p>
+<h1>Hasnain Ali</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Aspiring AI Engineer | Full-Stack Developer | Building intelligent &amp; scalable software • Learning ML/DL &amp; AI systems.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-<a href="https://github.com/hasnain0122E">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2B4C7E&center=true&vCenter=true&width=650&lines=Building+Generative+AI+%26+LLM+systems;Deep+Learning+%7C+ANN+%C2%B7+CNN+%C2%B7+RNN+%C2%B7+LSTM+%C2%B7+GRU;Turning+research+into+production-ready+AI;Final-Year+Software+Engineering+Student" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/hasnainali7867/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:hasnain0122@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://wa.me/923079856242" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-<a href="https://github.com/hasnain0122E" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<br/>
-<img src="https://komarev.com/ghpvc/?username=hasnain0122E&label=Profile%20Views&color=2B4C7E&style=for-the-badge" />
-
+<p><a href="https://github.com/hasnain0122e">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/135407336?u=d67f830d77d0c915899b5dd4f3529c5332e619e6&amp;v=4" width="180" alt="Hasnain Ali GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
-<br/>
+<h2>What teams can evaluate quickly</h2>
 
-## 🧠 About Me
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>37 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>483 contributions · 78 active days</p></td>
+</tr>
+</table>
 
-```yaml
-engineer:
-  name: "Hasnain Ali"
-  role: "AI/ML Engineer · Full Stack Developer"
-  location: "Karachi, Pakistan"
-  education: "B.S. Software Engineering @ Sindh Madressatul Islam University (SMIU)"
-  currently_building: "Attentra — an AI infrastructure platform that routes LLM requests to cost-optimal models"
-  currently_learning: ["Generative AI", "RAG Systems", "AI Agents", "Transformer internals"]
-  fun_fact: "I care more about *why* a model works than just that it works."
-```
+<p><sub>Aspiring AI Engineer | Full-Stack Developer | Building intelligent &amp; scalable software • Learning ML/DL &amp; AI systems.</sub></p>
 
-- 🔭 Building **Attentra**, an intelligent LLM-routing platform (my Final Year Project)
-- 🧩 Comfortable across the full AI stack — from **ANN/CNN/RNN/LSTM/GRU** fundamentals to **LLM & RAG** systems in production
-- 🛠️ Also a full-stack dev — React, Next.js, FastAPI, Flutter — so I can ship the AI, not just prototype it
-- 🎤 Co-Lead Organizer, **TEDxSMIU 2.0**
-- 💬 Ask me about **LLM integration, deep learning architectures, or AI product strategy**
+<h2>Proof at a glance</h2>
 
-<br/>
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>37</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>483</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-## ⚙️ Tech Stack
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hasnain0122e"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=hasnain0122e&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135407336%3Fu%3Dd67f830d77d0c915899b5dd4f3529c5332e619e6%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=hasnain0122e&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135407336%3Fu%3Dd67f830d77d0c915899b5dd4f3529c5332e619e6%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Hasnain Ali GitHub proof metrics" />
+</picture></a>
+</p>
 
-<div align="center">
+<h2>Selected work</h2>
 
-**AI / Machine Learning / Deep Learning**
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=hasnain0122e&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135407336%3Fu%3Dd67f830d77d0c915899b5dd4f3529c5332e619e6%26v%3D4&repos=hasnain0122e%2FAttentra%2Chasnain0122e%2FPEHRADAR---Detect-earlier.-Verify-faster.-Respond-smarter.%2Chasnain0122e%2FRAG_BASED_COURSEMATE_AI_PROJECT%2Chasnain0122e%2FSentence_Completion_Project_LSTM_GRU_RNN_NLP&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=hasnain0122e&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135407336%3Fu%3Dd67f830d77d0c915899b5dd4f3529c5332e619e6%26v%3D4&repos=hasnain0122e%2FAttentra%2Chasnain0122e%2FPEHRADAR---Detect-earlier.-Verify-faster.-Respond-smarter.%2Chasnain0122e%2FRAG_BASED_COURSEMATE_AI_PROJECT%2Chasnain0122e%2FSentence_Completion_Project_LSTM_GRU_RNN_NLP&v=recruiter-projects-1&mode=dark" width="100%" alt="Hasnain Ali selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/hasnain0122E/Attentra">Attentra</a></h3>
+<p>A selected public project.</p>
+<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/hasnain0122E/Attentra">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/hasnain0122E/PEHRADAR---Detect-earlier.-Verify-faster.-Respond-smarter.">PEHRADAR---Detect-earlier.-Verify-faster.-Respond-smarter.</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/hasnain0122E/RAG_BASED_COURSEMATE_AI_PROJECT">RAG_BASED_COURSEMATE_AI_PROJECT</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/hasnain0122E/Sentence_Completion_Project_LSTM_GRU_RNN_NLP">Sentence_Completion_Project_LSTM_GRU_RNN_NLP</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-<br/>
+<h2>Technical toolkit</h2>
 
-<img src="https://img.shields.io/badge/ANN-2B4C7E?style=flat-square"/>
-<img src="https://img.shields.io/badge/CNN-2B4C7E?style=flat-square"/>
-<img src="https://img.shields.io/badge/RNN-2B4C7E?style=flat-square"/>
-<img src="https://img.shields.io/badge/LSTM-2B4C7E?style=flat-square"/>
-<img src="https://img.shields.io/badge/GRU-2B4C7E?style=flat-square"/>
-<img src="https://img.shields.io/badge/Attention_Mechanism-2B4C7E?style=flat-square"/>
-<img src="https://img.shields.io/badge/Transformers-2B4C7E?style=flat-square"/>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=hasnain0122e&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135407336%3Fu%3Dd67f830d77d0c915899b5dd4f3529c5332e619e6%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=hasnain0122e&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135407336%3Fu%3Dd67f830d77d0c915899b5dd4f3529c5332e619e6%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Hasnain Ali technology stack" />
+</picture>
+</p>
 
-**Generative AI & LLMs**
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>38% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>31% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>22% of public code</sub></td>
+<td width="20%" align="center"><strong>Dart</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
 
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-2B4C7E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-2B4C7E?style=for-the-badge"/>
+<h2>Consistency signal</h2>
 
-**Backend & Web**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=hasnain0122e&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135407336%3Fu%3Dd67f830d77d0c915899b5dd4f3529c5332e619e6%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=hasnain0122e&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135407336%3Fu%3Dd67f830d77d0c915899b5dd4f3529c5332e619e6%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Hasnain Ali contribution activity" />
+</picture>
+</p>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+<hr />
 
-**Databases & Tools**
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/hasnain0122e">GitHub</a></td>
+</tr>
+</table>
 
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-
-</div>
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="./assets/stats.svg" />
-  <img height="165" src="./assets/top-langs.svg" />
-</div>
-
-<div align="center">
-  <img src="./assets/streak.svg" />
-</div>
-
-<div align="center">
-  <img src="./assets/trophy.svg" />
-</div>
-
-<div align="center">
-  <img src="./assets/activity-graph.svg" width="100%"/>
-</div>
-
-> These cards are generated once a day by a GitHub Action and committed straight into this repo (see `.github/workflows/update-stats.yml`), so they load instantly from GitHub itself instead of depending on a third-party server at page-load time.
-
-<br/>
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/hasnain0122E/Attentra">
-<img width="49%" src="./assets/pin-attentra.svg" />
-</a>
-<a href="https://github.com/hasnain0122E/Curo">
-<img width="49%" src="./assets/pin-curo.svg" />
-</a>
-
-<a href="https://github.com/hasnain0122E/Sentence_Completion_Project_LSTM_GRU_RNN_NLP">
-<img width="49%" src="./assets/pin-sentence-completion.svg" />
-</a>
-<a href="https://github.com/hasnain0122E/telco-customer-churn-prediction">
-<img width="49%" src="./assets/pin-churn.svg" />
-</a>
-
-</div>
-
-### 🧭 Attentra — Intelligent LLM Routing Platform
-> AI middleware that routes each request to the most cost-optimal LLM based on task complexity, quality, latency, and cost — with a full audit log of routing decisions.
-
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `OpenAI API` `Claude API` `Gemini API`
-
-### 🩺 Curo — AI Healthcare Mobile App
-> A Flutter healthcare app that scans prescriptions & lab reports, extracts structured medical data, and answers questions via AI — bilingual (English/Urdu).
-
-`Flutter` `Firebase` `Google ML Kit` `Gemini API` `Groq API`
-
-### ✍️ Sentence Completion — LSTM / GRU / RNN
-> A deep learning NLP model that completes half-written sentences and ranks the top-5 next-word predictions by probability. ~75% accuracy.
-
-`Python` `TensorFlow` `Keras` `LSTM` `GRU` `NLP` `Streamlit`
-
-### 📉 Telco Customer Churn Prediction
-> An end-to-end ML pipeline predicting customer churn from behavioral and account data, with full EDA and model comparison.
-
-`Python` `scikit-learn` `Pandas` `EDA`
-
-<br/>
-
-## 🌱 Learning Roadmap
-
-```text
-Machine Learning        Deep Learning              Now Building
-├── Supervised          ├── ANN                     ├── Generative AI
-├── Classification       ├── CNN                     ├── RAG Systems
-├── Feature Engineering ├── RNN / LSTM / GRU         ├── AI Agents
-└── Model Evaluation    ├── Attention Mechanism      ├── LLM Routing (Attentra)
-                        └── Transformers             └── Production AI Automation
-```
-
-<br/>
-
-<div align="center">
-
-### 📫 Let's connect and build something intelligent together
-
-<a href="https://www.linkedin.com/in/hasnainali7867/" target="_blank"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:hasnain0122@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://wa.me/923079856242" target="_blank"><img src="https://img.shields.io/badge/Chat_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B4C7E,100:0F2027&height=100&section=footer" width="100%"/>
-
-</div>
+<p align="center"><sub>Hasnain Ali · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hasnain0122e">GitSkins</a></sub></p>
